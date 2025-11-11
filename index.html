@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio | Mateus Camargo Faria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-shapes"></div>
+    <header class="nav">
+      <div class="logo">Mateus Camargo Faria</div>
+      <button class="menu-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
+        <a href="#habilidades" data-i18n="nav.skills">Habilidades</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experiência</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+        <div
+          class="language-switch"
+          role="group"
+          aria-label="Selecionar idioma"
+          data-i18n-attr="aria-label"
+          data-i18n-attr-key="languageSwitch.label"
+        >
+          <button type="button" class="language-option active" data-lang="pt">
+            PT
+          </button>
+          <button type="button" class="language-option" data-lang="en">EN</button>
+          <button type="button" class="language-option" data-lang="es">ES</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="topo">
+        <div class="hero-content">
+          <p class="hero-tag" data-i18n="hero.tag">Back-End Developer</p>
+          <p class="hero-subtext" data-i18n="hero.subtext">
+            Tenho 21 anos e estudo ADS. Estou em busca de conhecimento e novos
+            aprendizados constantemente.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contato" data-i18n="hero.primaryCta">
+              Vamos conversar
+            </a>
+            <a class="btn ghost" href="#projetos" data-i18n="hero.secondaryCta">
+              Ver projetos
+            </a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            class="avatar-image"
+            src="assets/profile.jpg"
+            alt="Foto de Mateus Camargo Faria"
+          />
+        </div>
+      </section>
+
+      <section class="card" id="sobre">
+        <h2 data-i18n="about.title">Sobre mim</h2>
+        <p data-i18n="about.description">
+          Sou estudante de Análise e Desenvolvimento de Sistemas, tenho 21 anos
+          e estou sempre buscando aprender algo novo. Sou muito determinado em
+          tudo o que eu faço e não desisto até chegar onde quero. O que mais me
+          atrai na tecnologia é a inovação dia após dia.
+        </p>
+        <div class="info-grid">
+          <div>
+            <span class="label" data-i18n="about.locationLabel">Localização</span>
+            <p class="value" data-i18n="about.locationValue">
+              São Paulo, Brasil
+            </p>
+          </div>
+          <div>
+            <span class="label" data-i18n="about.availabilityLabel">
+              Disponibilidade
+            </span>
+            <p class="value" data-i18n="about.availabilityValue">
+              Aberto(a) para propostas
+            </p>
+          </div>
+          <div>
+            <span class="label" data-i18n="about.languagesLabel">Idiomas</span>
+            <p class="value" data-i18n="about.languagesValue">
+              Português, Inglês
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="habilidades">
+        <div class="section-header">
+          <h2 data-i18n="skills.title">Habilidades</h2>
+        </div>
+        <div class="chips">
+          <span class="chip" data-i18n="skill.python">Python</span>
+          <span class="chip" data-i18n="skill.javascript">JavaScript</span>
+          <span class="chip" data-i18n="skill.communication">Comunicação</span>
+          <span class="chip" data-i18n="skill.teamwork">Trabalho em equipe</span>
+          <span class="chip" data-i18n="skill.css">CSS</span>
+          <span class="chip" data-i18n="skill.html">HTML</span>
+          <span class="chip" data-i18n="skill.sql">SQL</span>
+          <span class="chip" data-i18n="skill.awsAi">AWS AI Practitioner</span>
+        </div>
+      </section>
+
+      <section class="card" id="experiencia">
+        <div class="section-header">
+          <h2 data-i18n="experience.title">Experiência profissional</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date" data-i18n="experience.item1.date">
+              Out 2025 — Atual
+            </span>
+            <h3 data-i18n="experience.item1.title">
+              Alest Consultoria • Estágio em Desenvolvimento Back End
+            </h3>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date" data-i18n="experience.item2.date">
+              Ago 2025 — Out 2025
+            </span>
+            <h3 data-i18n="experience.item2.title">
+              P4 Negócios Imobiliários • Analista de crédito júnior
+            </h3>
+            <ul class="timeline-details">
+              <li data-i18n="experience.item2.point1">
+                Responsável pela análise de documentação e dados financeiros
+                para concessão de crédito.
+              </li>
+              <li data-i18n="experience.item2.point2">
+                Desenvolvimento de planilhas em Excel com fórmulas e tabelas
+                dinâmicas para organizar informações.
+              </li>
+              <li data-i18n="experience.item2.point3">
+                Apoio em automações simples com Python e SQL para consultas e
+                relatórios.
+              </li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date" data-i18n="experience.item3.date">
+              Abr 2025 — Ago 2025
+            </span>
+            <h3 data-i18n="experience.item3.title">
+              P4 Negócios Imobiliários • Assistente de crédito
+            </h3>
+            <ul class="timeline-details">
+              <li data-i18n="experience.item3.point1">
+                Atendimento presencial em São Paulo, suporte à equipe comercial
+                e organização de processos de crédito e documentação para
+                análise de crédito.
+              </li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date" data-i18n="experience.item4.date">
+              Abr 2023 — Mai 2024
+            </span>
+            <h3 data-i18n="experience.item4.title">
+              Solví Essencis Ambiental • Auxiliar de escritório
+            </h3>
+            <ul class="timeline-details">
+              <li data-i18n="experience.item4.point1">
+                Criação de relatórios gerenciais e organização de bancos de
+                dados internos.
+              </li>
+              <li data-i18n="experience.item4.point2">
+                Suporte administrativo com Pacote Office e controles em Excel.
+              </li>
+              <li data-i18n="experience.item4.point3">
+                Organização de processos e fluxo de informações da equipe.
+              </li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date" data-i18n="experience.item5.date">
+              Set 2021 — Mar 2023
+            </span>
+            <h3 data-i18n="experience.item5.title">
+              Solví Essencis Ambiental • Aprendiz
+            </h3>
+            <ul class="timeline-details">
+              <li data-i18n="experience.item5.point1">
+                Digitalização de documentos e auxílio nos processos
+                administrativos em geral.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="card contact" id="contato">
+        <div>
+          <h2 data-i18n="contact.title">Vamos criar algo juntos?</h2>
+          <p data-i18n="contact.description">
+            Preencha o formulário abaixo e entrarei em contato o quanto antes!
+          </p>
+        </div>
+        <form class="contact-form" action="mailto:mateus.fariac16@gmail.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="email" data-i18n="contact.emailLabel">Seu e-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              data-i18n-attr="placeholder"
+              data-i18n-attr-key="contact.emailPlaceholder"
+              placeholder="seu.email@exemplo.com"
+            />
+          </div>
+          <div class="form-group">
+            <label for="subject" data-i18n="contact.subjectLabel">Assunto</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              required
+              data-i18n-attr="placeholder"
+              data-i18n-attr-key="contact.subjectPlaceholder"
+              placeholder="Digite o assunto"
+            />
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n="contact.messageLabel">Mensagem</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              data-i18n-attr="placeholder"
+              data-i18n-attr-key="contact.messagePlaceholder"
+              placeholder="Digite sua mensagem"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn primary" data-i18n="contact.submitBtn">
+            Enviar mensagem
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        © <span id="year"></span>
+        <span data-i18n="footer.copy">
+          Mateus Camargo Faria. Todos os direitos reservados.
+        </span>
+      </p>
+      <div class="socials">
+        <a
+          href="https://github.com/mateuscamarg16"
+          aria-label="GitHub"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/mateus-camargo-4098b5201/"
+          aria-label="LinkedIn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
